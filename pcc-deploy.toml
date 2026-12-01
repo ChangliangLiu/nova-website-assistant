@@ -1,8 +1,8 @@
 agent_name = "nova-website-assistant"
 secret_set = "nova-website-assistant-onyx"
 region = "us-west"
-# This demo prioritizes latency over idle cost; adjust for your own deployment.
+# Adjust the agent profile and scaling for your own latency and cost needs.
 agent_profile = "agent-3x"
 [scaling]
-min_agents = 2
+min_agents = 0
 max_agents = 20
